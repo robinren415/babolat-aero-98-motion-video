@@ -1,0 +1,1 @@
+import {createFilm} from '../src/film-vertical.js';window.go=(async()=>{const f=new FontFace('Archivo',`url(${FONT})`,{weight:'100 900',stretch:'62% 125%'});document.fonts.add(await f.load());const c=document.createElement('canvas');c.width=1080;c.height=1920;document.body.append(c);window.film=createFilm(c)})();

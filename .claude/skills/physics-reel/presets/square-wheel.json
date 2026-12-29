@@ -1,0 +1,89 @@
+{
+  "name": "square-wheel",
+  "kind": "square-wheel",
+  "about": "A wagon with a goldfish bowl on two square wheels bangs along a flat road and glides over a road of humps that is worked out from the wheel. Then 5, 6 and 8 sides and a round one, each on its own road, a triangle that gets stuck, and a heart that doesn't.",
+  "facts": true,
+  "seed": 3,
+  "fps": 30,
+  "maxDuration": 30,
+  "tail": 4.5,
+  "background": {
+    "stops": ["#050914", "#0c1630", "#16264a", "#0a1020"],
+    "glow": "#3f6bd8",
+    "glowAt": [0.62, 0.36],
+    "glowSize": 0.42,
+    "glowAlpha": 0.22,
+    "vignette": 0.5,
+    "dots": 150,
+    "dotAlpha": 0.5
+  },
+  "bloom": { "strength": 0.34, "radius": 1.1 },
+  "hook": {
+    "lines": ["CAN SQUARE WHEELS", "ROLL SMOOTHLY?"],
+    "colors": ["#ffffff", "#ffd23f"],
+    "sizes": [68, 124],
+    "y": 0.0765,
+    "until": 3.2
+  },
+  "counter": { "show": false },
+  "end": { "banner": [], "loop": 0, "fadeOut": 0.06 },
+  "sim": {
+    "bpm": 180,
+    "bumps": 4,
+    "length": 22,
+    "inner": 110,
+    "base": 506,
+    "axle": 1012,
+    "say": [
+      [3.45, 4.9, "NOW A ROAD", "FULL OF BUMPS", "#ff8a6a"],
+      [5, 7.6, "THE WHEEL WAS FINE.", "IT WAS THE ROAD.", "#8ff0ff"],
+      [8, 9.45, "NEW WHEEL, NEW ROAD", "5 SIDES"],
+      [10, 11.45, "NEW WHEEL, NEW ROAD", "6 SIDES"],
+      [12, 12.95, "NEW WHEEL, NEW ROAD", "8 SIDES"],
+      [13, 14.45, "A ROUND WHEEL", "NEEDS A FLAT ROAD", "#8ff0ff"],
+      [15.06, 17, "3 SIDES:", "STUCK", "#ff5a4d"],
+      [17.55, 21.85, "ALMOST EVERY SHAPE", "HAS ITS ROAD."]
+    ]
+  },
+  "audio": {
+    "sfx": [
+      { "on": "slap", "sound": "thud", "pitch": 74, "vary": 0.05, "velFrom": "v", "velRef": 1, "gain": -1 },
+      { "on": "slap", "sound": "crunch", "pitch": 150, "vary": 0.08, "velFrom": "v", "velRef": 1, "gain": -10 },
+      { "on": "rattle", "sound": "chip", "pitch": 2300, "vary": 0.16, "velFrom": "v", "velRef": 1, "gain": -22 },
+      { "on": "rattle", "sound": "tick", "pitch": 1300, "vary": 0.2, "velFrom": "v", "velRef": 1, "gain": -18 },
+      { "on": "slosh", "sound": "splash", "pitch": 620, "vary": 0.2, "velFrom": "v", "velRef": 1, "gain": -17 },
+      { "on": "hop", "sound": "pop", "pitch": 300, "pitchFrom": "p", "pitchRef": 1, "pitchPow": 0.35, "gain": -13 },
+      { "on": "land", "sound": "thud", "pitch": 96, "gain": -9 },
+      { "on": "land", "sound": "glock", "pitch": 2217, "gain": -22 },
+      { "on": "crash", "sound": "thud", "pitch": 46, "gain": 6 },
+      { "on": "crash", "sound": "crunch", "pitch": 90, "gain": 2 },
+      { "on": "crash", "sound": "chip", "pitch": 720, "gain": -5 },
+      { "on": "crash2", "sound": "splash", "pitch": 420, "gain": -1 },
+      { "on": "crash2", "sound": "chip", "pitch": 1900, "gain": -9 },
+      { "on": "crash", "sound": "thud", "pitch": 118, "gain": 3, "send": 0.5 },
+      { "on": "crumble", "sound": "crunch", "pitch": 130, "vary": 0.3, "velFrom": "v", "velRef": 1, "gain": 0, "send": 0.4 },
+      { "on": "crumble", "sound": "thud", "pitch": 96, "vary": 0.2, "velFrom": "v", "velRef": 1, "gain": -3 },
+      { "on": "run", "sound": "glock", "pitch": 1, "pitchFrom": "f", "pitchRef": 1, "pitchPow": 1, "pitchMin": 40, "pitchMax": 4000, "velFrom": "v", "velRef": 1, "gain": -15, "send": 0.5 },
+      { "on": "clunk", "sound": "thud", "pitch": 88, "velFrom": "v", "velRef": 1, "gain": -5 },
+      { "on": "clunk", "sound": "tick", "pitch": 700, "velFrom": "v", "velRef": 1, "gain": -9 },
+      { "on": "drip", "sound": "pop", "pitch": 980, "velFrom": "v", "velRef": 1, "gain": -14, "send": 0.6 },
+      { "on": "mel", "sound": "bell", "pitch": 1, "pitchFrom": "f", "pitchRef": 1, "pitchPow": 1, "pitchMin": 40, "pitchMax": 4000, "velFrom": "v", "velRef": 1, "gain": -11, "send": 0.42 },
+      { "on": "mel", "sound": "marimba", "pitch": 1, "pitchFrom": "f", "pitchRef": 1, "pitchPow": 1, "pitchMin": 40, "pitchMax": 4000, "velFrom": "v", "velRef": 1, "gain": -13 },
+      { "on": "mel2", "sound": "glock", "pitch": 1, "pitchFrom": "f", "pitchRef": 1, "pitchPow": 1, "pitchMin": 40, "pitchMax": 4000, "velFrom": "v", "velRef": 1, "gain": -10, "send": 0.5 },
+      { "on": "mel3", "sound": "bell", "pitch": 1, "pitchFrom": "f", "pitchRef": 1, "pitchPow": 1, "pitchMin": 40, "pitchMax": 4000, "velFrom": "v", "velRef": 1, "gain": -16, "send": 0.42 },
+      { "on": "sparkle", "sound": "glock", "pitch": 1, "pitchFrom": "f", "pitchRef": 1, "pitchPow": 1, "pitchMin": 40, "pitchMax": 4000, "velFrom": "v", "velRef": 1, "gain": -18, "send": 0.6 },
+      { "on": "oom", "sound": "bass", "pitch": 1, "pitchFrom": "f", "pitchRef": 1, "pitchPow": 1, "pitchMin": 30, "pitchMax": 4000, "velFrom": "v", "velRef": 1, "gain": -9 },
+      { "on": "oom", "sound": "pizz", "pitch": 2, "pitchFrom": "f", "pitchRef": 1, "pitchPow": 1, "pitchMin": 30, "pitchMax": 4000, "velFrom": "v", "velRef": 1, "gain": -11 },
+      { "on": "pah", "sound": "pizz", "pitch": 1, "pitchFrom": "f", "pitchRef": 1, "pitchPow": 1, "pitchMin": 30, "pitchMax": 4000, "velFrom": "v", "velRef": 1, "gain": -14.5, "send": 0.4 }
+    ],
+    "beds": [
+      { "type": "whoosh", "curve": "speed", "ref": 900, "gain": -22, "pow": 1.2 },
+      { "type": "pad", "notes": [57, 61, 64], "gain": -25, "start": 4.6, "stop": 15, "in": 1.5, "out": 0.05 },
+      { "type": "pad", "notes": [57, 61, 64, 69], "gain": -20, "start": 17.5, "stop": 21.8, "in": 0.2, "out": 0.8 },
+      { "type": "rumble", "curve": "rough", "ref": 1, "gain": -14 }
+    ],
+    "climax": { "gain": -7, "rise": 0.5, "riseGain": -26, "chord": "major", "instrument": "bell", "transpose": -3 },
+    "limit": 5,
+    "reverb": 0.28
+  }
+}

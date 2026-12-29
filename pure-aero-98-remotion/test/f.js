@@ -1,0 +1,1 @@
+import {createFilm} from '../src/film.js';window.go=(async()=>{const f=new FontFace('Archivo',`url(${FONT})`,{weight:'100 900',stretch:'62% 125%'});document.fonts.add(await f.load());const c=document.createElement('canvas');c.width=1920;c.height=1080;document.body.append(c);window.film=createFilm(c)})();

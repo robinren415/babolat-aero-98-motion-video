@@ -1,0 +1,175 @@
+{
+  "name": "hex-jaws",
+  "kind": "hex-jaws",
+  "about": "Two claws on the walls take turns: each one closes all the way around the balls in its mouth and squeezes them flat, and every crushed ball comes back as three of a new colour, until the hexagon bursts.",
+  "seed": 6,
+  "fps": 30,
+  "maxDuration": 50,
+  "tail": 5,
+  "background": {
+    "stops": [
+      "#06070b",
+      "#0b0d16",
+      "#06070b"
+    ],
+    "glow": "#1c2140",
+    "glowAt": [
+      0.5,
+      0.445
+    ],
+    "glowSize": 0.45,
+    "glowAlpha": 0.4,
+    "vignette": 0.55
+  },
+  "bloom": {
+    "strength": 0.45,
+    "radius": 1
+  },
+  "hook": {
+    "lines": [
+      "EVERY BALL THEY CRUSH",
+      "COMES BACK AS 3"
+    ],
+    "colors": [
+      "#ffffff",
+      "#2ee6a6"
+    ],
+    "sizes": [
+      64,
+      104
+    ],
+    "y": 0.085
+  },
+  "counter": {
+    "label": "BALLS",
+    "y": 0.765,
+    "size": 150,
+    "labelSize": 52,
+    "color": "#ffffff",
+    "labelColor": "#ffd166",
+    "glow": "#ff4d6d"
+  },
+  "end": {
+    "banner": [
+      "{n} BALLS",
+      "OVERFLOW!"
+    ],
+    "colors": [
+      "#ffffff",
+      "#ff5a3d"
+    ],
+    "sizes": [
+      80,
+      130
+    ],
+    "fadeOut": 0.8
+  },
+  "palette": {
+    "balls": [
+      "#2ee6a6",
+      "#4cc9f0",
+      "#9b7bff",
+      "#ff4fa3",
+      "#ff4d4d",
+      "#ffd166",
+      "#9ef01a",
+      "#ff9e3d"
+    ],
+    "hex": "#f4f6ff",
+    "hot": "#ff5a3d",
+    "jaw": "#bcc4d4"
+  },
+  "sim": {
+    "centerY": 0.445,
+    "hexRadius": 450,
+    "ball": 13,
+    "arm": 0.5,
+    "armWidth": 20,
+    "hub": 34,
+    "rest": 75,
+    "crushTo": 42,
+    "start": 1,
+    "spawn": 3,
+    "burstAt": 720,
+    "firstPop": 2.1,
+    "interval": 2.5,
+    "speedUp": 0.96,
+    "minInterval": 1.75,
+    "swingTime": 0.42,
+    "closeTime": 0.36,
+    "crushTime": 0.34,
+    "openTime": 0.6,
+    "minMotion": 0.6,
+    "homeGain": 4,
+    "homeMax": 650,
+    "spread": 0.9,
+    "bounce": 0.55,
+    "damping": 0.9995,
+    "substeps": 8,
+    "iterations": 2,
+    "fall": 2400,
+    "burstSplit": 2,
+    "homeCore": 24
+  },
+  "audio": {
+    "melody": {
+      "tune": "mountain-king",
+      "follow": "count",
+      "followRef": 10,
+      "followPow": 0.22,
+      "maxTempo": 2.4,
+      "instrument": "pluck",
+      "transpose": 0,
+      "gain": -5,
+      "pulseGain": -9,
+      "stopBefore": 0.6
+    },
+    "sfx": [
+      {
+        "on": "crush",
+        "sound": "crunch",
+        "pitch": 180,
+        "vary": 0.25,
+        "gain": -15,
+        "max": 18
+      },
+      {
+        "on": "bite",
+        "sound": "thud",
+        "pitch": 62,
+        "gain": -10
+      },
+      {
+        "on": "tap",
+        "sound": "tick",
+        "scale": [
+          0,
+          3,
+          5,
+          7,
+          10
+        ],
+        "base": 76,
+        "octaves": 2,
+        "gain": -27,
+        "max": 12
+      }
+    ],
+    "beds": [
+      {
+        "type": "pad",
+        "notes": [
+          35,
+          42,
+          47
+        ],
+        "gain": -28
+      }
+    ],
+    "climax": {
+      "gain": -2,
+      "rise": 1.5
+    },
+    "reverb": 0.22
+  }
+}

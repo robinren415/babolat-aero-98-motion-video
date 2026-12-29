@@ -1,0 +1,6 @@
+import * as THREE from 'three';import {buildRacket} from '../src/racket.js';import {studioEnv} from '../src/studio.js';
+window.go=(async()=>{const f=new FontFace('Archivo',`url(${FONT})`,{weight:'100 900',stretch:'62% 125%'});document.fonts.add(await f.load());
+ const ren=new THREE.WebGLRenderer({antialias:true,preserveDrawingBuffer:true});ren.setPixelRatio(2);ren.setSize(1000,1000);document.body.append(ren.domElement);ren.shadowMap.enabled=true;ren.shadowMap.type=THREE.VSMShadowMap;
+ const s=new THREE.Scene();s.background=new THREE.Color('#e3e8e3');s.environment=studioEnv(ren);const l=new THREE.DirectionalLight('#fff',1.6);l.position.set(-34,52,95);l.castShadow=true;l.shadow.mapSize.set(2048,2048);Object.assign(l.shadow.camera,{left:-60,right:60,top:60,bottom:-60,near:10,far:260});l.shadow.radius=4;l.shadow.bias=-.0008;l.shadow.normalBias=.05;s.add(l);
+ const c=new THREE.PerspectiveCamera(28,1,1,600);const r=buildRacket(),p=new THREE.Group();p.rotation.order='ZXY';p.add(r.group);s.add(p);r.flax.forEach(m=>m.visible=false);
+ window.view=(py,dist,rx,ry,rz,px=0)=>{r.group.position.set(-px,-py,0);p.rotation.set(rx*Math.PI/180,ry*Math.PI/180,rz*Math.PI/180);c.position.z=dist;ren.render(s,c)}})();
